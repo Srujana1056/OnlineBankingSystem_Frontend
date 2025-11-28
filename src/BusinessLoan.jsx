@@ -35,7 +35,7 @@ export default function BusinessLoan() {
     panCard: null,
     businessPan: null,
     gstCertificate: null,
-    businessRegistration: null,
+    businessRegistrationFile: null,
     bankStatements: null,
     profitLossStatement: null,
     balanceSheet: null,
@@ -381,7 +381,7 @@ export default function BusinessLoan() {
               <label>Business Registration Certificate *</label>
               <input
                 type="file"
-                name="businessRegistration"
+                name="businessRegistrationFile"
                 onChange={handleInputChange}
                 accept=".pdf,.jpg,.jpeg,.png"
                 required

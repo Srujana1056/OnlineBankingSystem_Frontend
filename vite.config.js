@@ -4,5 +4,5 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: "/OnlineBanking_Frontend",
+  base: "/",   // ✔ FIXED FOR DOCKER + NGINX + K8s
 })
